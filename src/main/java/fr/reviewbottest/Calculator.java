@@ -11,6 +11,7 @@ public final class Calculator {
      * Creates a calculator.
      */
     public Calculator() {
+        // No initialization is required.
     }
 
     /**
