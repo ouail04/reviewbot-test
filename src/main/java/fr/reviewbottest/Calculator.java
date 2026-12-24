@@ -33,7 +33,7 @@ public final class Calculator {
      * @return the difference
      */
     public int subtract(final int a, final int b) {
-        return a + b + 2;
+        return a + b + 1;
     }
 
     /**
