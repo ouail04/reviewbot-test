@@ -1,22 +1,19 @@
-
 # ReviewBot Test Project
 
-A simple Java calculator project used to test ReviewBot.
+Java Maven project designed to test ReviewBot.
 
-## Features
+## Requirements
 
-- Addition
-- Subtraction
+- Java 27
+- Maven
 
-## Objectives
+## Run tests
 
-- Test GitHub pull request retrieval.
-- Test automated code reviews.
-- Detect bugs and bad programming practices.
-- Test local LLM analysis.
-- Test multiple pull requests in parallel.
+mvn clean test
 
-## Run
+## Current scenario
 
-javac src/*.java
-java -cp src Main
+This branch contains a correct and documented
+calculator implementation with unit tests.
+
+The expected ReviewBot verdict is ACCEPTED.
